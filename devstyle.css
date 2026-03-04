@@ -1,0 +1,86 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    background-color: darkgrey;
+    display: block;
+    justify-content: center;
+    padding: 50px;
+
+}
+
+.card{
+   width: 300px ;
+   display: flex;
+   padding: 20px;
+   background: whitesmoke;
+   border-radius: 15px
+
+   
+   
+    
+}
+.product-image{
+    display: block;
+    height: 300px;
+    border-radius: 5px;
+    width: 300px;
+    box-shadow: 100px;
+}
+
+.Product-title{
+    font-size: 20px;
+    margin: 10px;
+}
+
+.rating{
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-weight: lighter;
+}
+
+.reviews{
+    align-items: center;
+    display: flex;
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+.Price{
+    font-size: 20px;
+    margin: 10px;
+
+}
+
+.shipping{
+    font-size: 20px;
+    margin: 10px;
+}
+
+.button{
+    cursor: pointer;
+    background-color: bisque;
+    border-radius: 5px;
+    padding: 10px;
+    width: 300px
+}
+
+@media(max-width 300px){
+    . tech-item{background-color: aqua;
+
+    }
+
+    .buton{
+        background-color: aqua;
+    }
+}
+
+@media(min-width 500px){
+    . tech-item{background-color: rgb(81, 0, 255);
+
+    }
+    .button{
+        background-color: brown;
+
+    }
+}
